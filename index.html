@@ -408,8 +408,8 @@ function renderStand(){
 }
 /* playoff picture: ESPN's own seeding (playoffSeed, with its tiebreakers) and clinch marks; if a feed lacks seeds,
    fall back to division leaders 1-4 and the best of the rest 5-7, ordered by win percentage then point differential */
-const CLINCH={'*':['Clinched #1 seed','cl'],z:['Clinched bye','cl'],y:['Clinched division','cl'],x:['Clinched playoff berth','cl'],e:['Eliminated','el']};
-const CLAB={'*':'#1 seed',z:'Bye',y:'Div',x:'In',e:'Out'};
+const CLINCH={'*':['Clinched #1 seed','cl'],z:['Clinched division','cl'],y:['Clinched wild card','cl'],x:['Clinched playoff berth','cl'],e:['Eliminated','el']};
+const CLAB={'*':'#1 seed',z:'Div',y:'WC',x:'In',e:'Out'};
 function seedConf(c){
   const ents=c.ents.slice(),num=t=>+t.m.playoffSeed;
   if(ents.every(t=>num(t)>0))return ents.sort((a,b)=>num(a)-num(b));
